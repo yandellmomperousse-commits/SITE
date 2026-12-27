@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mon Projet Marketing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Boost<span>Web</span></div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#methode">Méthode</a>
+      <a href="#contact" class="btn-nav">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section principale (Hero) -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Développe ta visibilité et attire plus de clients</h1>
+        <p>Une stratégie claire, des campagnes ciblées et un site pensé pour convertir tes visiteurs.</p>
+        <a href="#contact" class="btn-primary">Demander un devis</a>
+      </div>
+    </section>
+
+    <!-- Section Services -->
+    <section id="services" class="section">
+      <h2>Nos services</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Réseaux sociaux</h3>
+          <p>Création de contenu engageant et gestion de communauté pour faire grandir ton audience.</p>
+        </article>
+        <article class="card">
+          <h3>Référencement (SEO)</h3>
+          <p>Optimisation de ton site pour apparaître plus haut dans les résultats de recherche.</p>
+        </article>
+        <article class="card">
+          <h3>Publicité en ligne</h3>
+          <p>Campagnes ciblées pour toucher les bonnes personnes au bon moment.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section Méthode / Chiffres -->
+    <section id="methode" class="section alt-bg">
+      <h2>Une méthode simple en 3 étapes</h2>
+      <div class="grid">
+        <div class="step-box">
+          <span class="number">01</span>
+          <h3>Audit</h3>
+          <p>Analyse de ton projet, de ton audience et de tes objectifs.</p>
+        </div>
+        <div class="step-box">
+          <span class="number">02</span>
+          <h3>Stratégie</h3>
+          <p>Plan d'action concret adapté à tes moyens et à ton calendrier.</p>
+        </div>
+        <div class="step-box">
+          <span class="number">03</span>
+          <h3>Suivi</h3>
+          <p>Mesure des résultats et ajustements pour progresser en continu.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section">
+      <h2>Parle-nous de ton projet</h2>
+      <form id="contact-form" class="contact-form">
+        <input type="text" id="nom" placeholder="Ton nom" required />
+        <input type="email" id="email" placeholder="Ton adresse e-mail" required />
+        <textarea id="message" rows="4" placeholder="Décris brièvement ton besoin..." required></textarea>
+        <button type="submit" class="btn-primary">Envoyer le message</button>
+        <p id="form-feedback" class="feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 BoostWeb — Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
